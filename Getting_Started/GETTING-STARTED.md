@@ -4,7 +4,7 @@ Hey! 👋 This is your first-day setup guide. Follow it top to bottom and by the
 have the project on your laptop, ready to go. Take your time — there's no rush, and it's
 totally normal to Google things or ask the AI (or me) when you're stuck.
 
-Should take about 20–30 minutes. Let's go.
+Should take about 20–30 minutes.
 
 ---
 
@@ -84,7 +84,8 @@ Nothing visible happens — that's normal. It just saved your details.
 3. Press Enter. Git will download everything into a new folder called `TicketingSystem`.
 
 ✅ **Check it worked:** type `cd TicketingSystem` then `ls` (Mac/Git Bash) — you should see
-   files like `README.md`, `GUIDE.md`, and `TASKS.md`.
+   a folder called `Getting_Started`. The guides (`README.md`, `GUIDE.md`, `TASKS.md`)
+   live inside it.
 
 ---
 
@@ -92,7 +93,8 @@ Nothing visible happens — that's normal. It just saved your details.
 
 1. Open VS Code.
 2. **File → Open Folder**, then pick the `TicketingSystem` folder you just cloned.
-3. You'll see the files on the left. Click `README.md` to start.
+3. You'll see the files on the left. Open the `Getting_Started` folder and click
+   `README.md` to start.
 
 🎉 **You're set up!** From here, open `README.md` and it'll point you to the guide and your
 task list. The very first tasks walk you through using Git properly.

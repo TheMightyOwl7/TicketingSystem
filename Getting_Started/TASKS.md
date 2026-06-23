@@ -11,9 +11,10 @@ progress and help if you're stuck.
 > - **Understand** — the questions to ask the AI until you can explain it yourself.
 > - **Check** — how you know it actually worked.
 >
-> A task isn't done when the AI produces code. **It's done when you can explain what that
-> code does and you've seen it work.** If you can't explain it, ask the AI to break it
-> down until you can. (See [`GUIDE.md`](./GUIDE.md) Section 2.)
+> A task isn't done when the AI produces code. **It's done when you get the gist of what
+> that code does and you've seen it work.** You don't need to follow every line — just
+> enough to picture what's happening and where it fits. If a chunk is a total mystery, ask
+> the AI to explain it more simply. (See [`GUIDE.md`](./GUIDE.md) Section 2.)
 
 ---
 
@@ -162,7 +163,7 @@ deploying it to the internet so anyone can use it. We'll pick the next challenge
 
 **Two habits to carry with you:**
 - The Git rhythm every session: `pull → work → status → add → commit → push`.
-- The AI rhythm every task: `Ask → Read → Understand → Run → Iterate` — and never use code
-  you can't explain.
+- The AI rhythm every task: `Ask → Read → Understand → Run → Iterate` — always get the
+  gist of what you're using, even if the fine detail stays fuzzy.
 
 You've got this. 💪

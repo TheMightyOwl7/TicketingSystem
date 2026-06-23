@@ -34,14 +34,17 @@ Stage 5   Add a database         → tickets get saved permanently
 ```
 
 Don't rush. Each stage adds one concept. The goal of each task isn't "did the AI produce
-code" — it's **"can I explain what this code does and why it's here."** If you can't
-explain it, you're not done. Ask the AI to explain it until you can.
+code" — it's **"do I get the gist of what this does and why it's here."** You don't need
+to follow every technical detail. You do want the overall picture.
 
-## 🎯 The one rule
+## 🎯 The golden rule
 
-**Never paste in code you can't explain.** If the AI gives you something you don't
-understand, ask it: *"Explain what this does, line by line, like I'm new."* Understanding
-beats speed every time. That understanding is the entire point of this project.
+**Don't blindly copy-paste code you have no clue about.** You don't need to understand
+every line — nobody does, and that's fine. But before you use what the AI gives you, get
+the *gist*: what is this for, roughly how does it work, and where does it fit? If you have
+no idea, ask: *"Give me the plain-English version of what this does."* Aim to understand
+the shape of it, not memorise the details. That overall understanding is the whole point
+of this project.
 
 ## 🆘 When you get stuck
 

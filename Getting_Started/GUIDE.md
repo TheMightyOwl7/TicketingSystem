@@ -68,15 +68,18 @@ you doing the architect's job. The AI fills in the bricklaying.
 
 ```
 1. ASK      → describe what you want, with detail and constraints
-2. READ     → look at what it produced. Don't paste it in blind.
-3. UNDERSTAND → "Explain this line by line like I'm new." Ask until it clicks.
+2. READ     → look at what it produced. Don't paste it in totally blind.
+3. GET THE GIST → "What does this do, in plain English?" Enough to picture it.
 4. RUN      → actually try it. Does it work? Does it look right?
 5. ITERATE  → "The button doesn't do anything when clicked, fix that." Repeat.
 ```
 
-Step 3 is non-negotiable. **Never use code you can't explain.** If you skip understanding,
-you're just a copy-paste machine — and the moment something breaks, you're helpless. The
-whole point is that *you* understand the system.
+Step 3 is the important one — but let's be real about what it means. You **don't** need to
+understand every line; nobody reads code that way, and you'll slow to a crawl if you try.
+What you want is the **gist**: what is this chunk for, roughly how does it work, and where
+does it fit in the app? If a piece is a total black box to you, that's the signal to ask
+the AI to explain it more simply — not to memorise it. Understanding the *shape* of the
+system is the goal; the fine detail can stay fuzzy.
 
 ### When something breaks (it will)
 
